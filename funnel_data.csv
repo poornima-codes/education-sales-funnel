@@ -1,0 +1,21 @@
+Lead ID,Enquiry Date,Program,Lead Source,Contacted,Counselled,Applied,Admitted
+1,2026-10-02,Online MBA,Website,1,1,1,1
+2,2026-10-03,Online MBA,Referral,1,1,1,0
+3,2026-10-04,Data Science,Social Media,1,1,0,0
+4,2026-10-05,Online MBA,Advertisement,1,0,0,0
+5,2026-10-06,Digital Marketing,Website,1,1,1,1
+6,2026-10-07,Data Science,Referral,1,1,0,0
+7,2026-10-08,Online MBA,Social Media,1,1,1,0
+8,2026-10-09,Digital Marketing,Advertisement,0,0,0,0
+9,2026-10-10,Online MBA,Website,1,1,1,1
+10,2026-10-11,Data Science,Social Media,1,0,0,0
+11,2026-10-12,Digital Marketing,Referral,1,1,1,0
+12,2026-10-13,Online MBA,Advertisement,1,1,0,0
+13,2026-10-14,Data Science,Website,1,1,1,1
+14,2026-10-15,Digital Marketing,Social Media,1,1,0,0
+15,2026-10-16,Online MBA,Referral,1,1,1,1
+16,2026-10-17,Data Science,Advertisement,1,0,0,0
+17,2026-10-18,Digital Marketing,Website,1,1,1,0
+18,2026-10-19,Online MBA,Social Media,1,1,1,1
+19,2026-10-20,Data Science,Referral,1,1,1,0
+20,2026-10-21,Digital Marketing,Advertisement,1,1,0,0
